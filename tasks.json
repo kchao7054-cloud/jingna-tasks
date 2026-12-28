@@ -1,10 +1,10 @@
 [
  {
-  "task_id": "TASK-20261228-991962533829-4-r1",
+  "task_id": "TASK-20261228-991962533829-4-r1-g1",
   "ledger_task_id": "TASK-20261228-991962533829-4",
   "product_id": "991962533829",
   "stage": "制作",
-  "role": "制作岗",
+  "role": "制作岗-991962533829",
   "title": "沥水",
   "target_url": "https://mobile.yangkeduo.com/goods.html?goods_id=991962533829",
   "product_url": "https://mobile.yangkeduo.com/goods.html?goods_id=991962533829",
@@ -15,11 +15,11 @@
   "status": "queued"
  },
  {
-  "task_id": "TASK-20261228-601251866032-4-r2",
+  "task_id": "TASK-20261228-601251866032-4-r2-g1",
   "ledger_task_id": "TASK-20261228-601251866032-4",
   "product_id": "601251866032",
   "stage": "制作",
-  "role": "制作岗",
+  "role": "制作岗-601251866032",
   "title": "旋转刀架",
   "target_url": "https://mobile.yangkeduo.com/goods.html?goods_id=601251866032",
   "product_url": "https://mobile.yangkeduo.com/goods.html?goods_id=601251866032",
@@ -30,11 +30,11 @@
   "status": "queued"
  },
  {
-  "task_id": "TASK-20261228-856981009831-4",
+  "task_id": "TASK-20261228-856981009831-4-g1",
   "ledger_task_id": "TASK-20261228-856981009831-4",
   "product_id": "856981009831",
   "stage": "制作",
-  "role": "制作岗",
+  "role": "制作岗-856981009831",
   "title": "窗槽刷",
   "target_url": "https://mobile.yangkeduo.com/goods.html?goods_id=856981009831",
   "product_url": "https://mobile.yangkeduo.com/goods.html?goods_id=856981009831",
@@ -45,11 +45,11 @@
   "status": "queued"
  },
  {
-  "task_id": "TASK-20261228-723575952287-4-r2",
+  "task_id": "TASK-20261228-723575952287-4-r2-g1",
   "ledger_task_id": "TASK-20261228-723575952287-4",
   "product_id": "723575952287",
   "stage": "制作",
-  "role": "制作岗",
+  "role": "制作岗-723575952287",
   "title": "新款擦窗器家用带喷水刮擦一体擦玻璃神器户外高层玻璃刮清洁工具",
   "target_url": "https://mobile.yangkeduo.com/goods.html?goods_id=723575952287",
   "product_url": "https://mobile.yangkeduo.com/goods.html?goods_id=723575952287",
@@ -60,11 +60,11 @@
   "status": "queued"
  },
  {
-  "task_id": "TASK-20261228-158268417166-4-r2",
+  "task_id": "TASK-20261228-158268417166-4-r2-g1",
   "ledger_task_id": "TASK-20261228-158268417166-4",
   "product_id": "158268417166",
   "stage": "制作",
-  "role": "制作岗",
+  "role": "制作岗-158268417166",
   "title": "双面擦玻璃神器家用高楼单层玻璃强磁刮水搽窗户器清洗保洁工具",
   "target_url": "https://mobile.yangkeduo.com/goods.html?goods_id=158268417166",
   "product_url": "https://mobile.yangkeduo.com/goods.html?goods_id=158268417166",
@@ -75,11 +75,11 @@
   "status": "queued"
  },
  {
-  "task_id": "TASK-20261228-1042578579676-5",
+  "task_id": "TASK-20261228-1042578579676-5-g1",
   "ledger_task_id": "TASK-20261228-1042578579676-5",
   "product_id": "1042578579676",
   "stage": "质检",
-  "role": "质检岗",
+  "role": "质检岗-1042578579676",
   "title": "厨房置物架移动隔板置物架多层置物架厨房夹缝调料果蔬收纳架带轮",
   "target_url": "https://mobile.yangkeduo.com/goods.html?goods_id=1042578579676",
   "product_url": "https://mobile.yangkeduo.com/goods.html?goods_id=1042578579676",
@@ -90,11 +90,11 @@
   "status": "queued"
  },
  {
-  "task_id": "TASK-20261228-1035670929538-4-r2",
+  "task_id": "TASK-20261228-1035670929538-4-r2-g1",
   "ledger_task_id": "TASK-20261228-1035670929538-4",
   "product_id": "1035670929538",
   "stage": "制作",
-  "role": "制作岗",
+  "role": "制作岗-1035670929538",
   "title": "压蒜器",
   "target_url": "https://mobile.yangkeduo.com/goods.html?goods_id=1035670929538",
   "product_url": "https://mobile.yangkeduo.com/goods.html?goods_id=1035670929538",
@@ -105,11 +105,11 @@
   "status": "queued"
  },
  {
-  "task_id": "TASK-20261228-862111434947-4",
+  "task_id": "TASK-20261228-862111434947-4-g1",
   "ledger_task_id": "TASK-20261228-862111434947-4",
   "product_id": "862111434947",
   "stage": "制作",
-  "role": "制作岗",
+  "role": "制作岗-862111434947",
   "title": "升级喷水擦玻璃神器家政保洁专用工具单面刮水器洗窗户玻璃清洁刷",
   "target_url": "https://mobile.yangkeduo.com/goods.html?goods_id=862111434947",
   "product_url": "https://mobile.yangkeduo.com/goods.html?goods_id=862111434947",
